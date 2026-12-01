@@ -545,6 +545,28 @@ button,a,input,select,textarea{touch-action:manipulation}
   .cta-contacts{gap:12px}
   .gallery-strip{height:220px}
 }
+
+/* ── Cổng học tập (NCB IT Platform) ── */
+.portal-bg{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%)}
+.portal-bg .sec-header h2{color:#fff}
+.portal-bg .sec-header p{color:#aab4cc}
+.portal-bg .sec-header .eyebrow{color:var(--gold)}
+.portal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.portal-card{display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px 20px;color:#fff;text-decoration:none;transition:transform .2s,background .2s,border-color .2s;min-height:100%}
+.portal-card:hover,.portal-card:focus-visible{transform:translateY(-4px);background:rgba(255,255,255,.1);border-color:var(--gold);outline:none}
+.portal-card .p-ico{font-size:34px;line-height:1}
+.portal-card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:700;letter-spacing:.3px;margin:4px 0 0}
+.portal-card p{font-size:13.5px;color:#c4cce0;line-height:1.6;flex:1}
+.portal-card .p-go{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;color:var(--gold);letter-spacing:.5px}
+.portal-card.primary{background:var(--red);border-color:var(--red)}
+.portal-card.primary p{color:#ffe3df}
+.portal-card.primary .p-go{color:#fff}
+.portal-card.primary:hover{background:var(--red-dark);border-color:var(--gold)}
+.portal-note{text-align:center;color:#8f9bb8;font-size:13px;margin-top:22px}
+.portal-note a{color:var(--gold-light)}
+@media(max-width:900px){.portal-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.portal-grid{grid-template-columns:1fr}.portal-card{padding:18px 16px}}
+.nav-links a.nav-portal{color:var(--gold-light)}
 </style>
 </head>
 <body>
@@ -568,6 +590,7 @@ button,a,input,select,textarea{touch-action:manipulation}
         <li><a href="#programs">Ngành học</a></li>
         <li><a href="#schedule">Lịch tuyển sinh</a></li>
         <li><a href="#faq">Hỏi đáp</a></li>
+        <li><a href="#portal" class="nav-portal">🎓 Cổng học tập</a></li>
         <li><a href="#contact" class="nav-cta">📋 Đăng ký ngay</a></li>
       </ul>
       <a href="tel:0839888566" class="nav-m-call" aria-label="Gọi tư vấn">📞</a>
@@ -590,6 +613,7 @@ button,a,input,select,textarea{touch-action:manipulation}
 
 <!-- ── MOBILE QUICK STRIP ── -->
 <div class="m-strip" id="mStrip">
+  <a class="m-chip tap" href="#portal" style="text-decoration:none;border-color:rgba(232,160,32,.5)"><span style="font-size:18px">🎓</span><span class="cl" style="color:#fff">Cổng<br>học tập</span></a>
   <div class="m-chip"><span class="cv">15</span><span class="cl">Ngành<br>đào tạo</span></div>
   <div class="m-chip"><span class="cv">0₫</span><span class="cl">Học phí<br>THCS</span></div>
   <div class="m-chip"><span class="cv">1.315</span><span class="cl">Chỉ tiêu<br>năm 2026</span></div>
@@ -1078,6 +1102,45 @@ button,a,input,select,textarea{touch-action:manipulation}
   </div>
 </section>
 
+<!-- ── CỔNG HỌC TẬP & THI TRỰC TUYẾN (NCB IT Platform) ── -->
+<section class="section portal-bg" id="portal">
+  <div class="container">
+    <div class="sec-header reveal">
+      <div class="eyebrow">Dành cho sinh viên &amp; giảng viên</div>
+      <h2>Cổng Học Tập &amp; Thi Trực Tuyến</h2>
+      <p>Làm bài thi, xem điểm, tải học liệu – học mọi lúc, mọi nơi</p>
+      <div class="divider"></div>
+    </div>
+    <div class="portal-grid">
+      <a class="portal-card primary reveal delay-1" href="https://thi.tuyensinhnghe.com/app/exam">
+        <span class="p-ico">📝</span>
+        <h3>Thi trực tuyến</h3>
+        <p>Vào kỳ thi được phân công, bài làm tự động lưu từng câu – mất mạng không mất bài.</p>
+        <span class="p-go">Vào phòng thi →</span>
+      </a>
+      <a class="portal-card reveal delay-2" href="https://thi.tuyensinhnghe.com/app/materials">
+        <span class="p-ico">📚</span>
+        <h3>Học liệu</h3>
+        <p>Bài giảng, tài liệu, video của lớp học phần – xem trực tuyến hoặc tải về.</p>
+        <span class="p-go">Mở kho học liệu →</span>
+      </a>
+      <a class="portal-card reveal delay-3" href="https://thi.tuyensinhnghe.com/app/exam">
+        <span class="p-ico">📊</span>
+        <h3>Kết quả &amp; phúc khảo</h3>
+        <p>Xem điểm các kỳ thi, gửi yêu cầu phúc khảo và theo dõi phản hồi.</p>
+        <span class="p-go">Xem kết quả →</span>
+      </a>
+      <a class="portal-card reveal delay-4" href="https://thi.tuyensinhnghe.com/app/login">
+        <span class="p-ico">👨‍🏫</span>
+        <h3>Giảng viên &amp; quản trị</h3>
+        <p>Ngân hàng câu hỏi, tổ chức thi, chấm điểm, thống kê, trợ lý AI.</p>
+        <span class="p-go">Đăng nhập →</span>
+      </a>
+    </div>
+    <p class="portal-note">Tài khoản do Khoa cấp · Website giảng viên: <a href="https://thi.tuyensinhnghe.com/">thi.tuyensinhnghe.com</a></p>
+  </div>
+</section>
+
 <!-- ── FOOTER ── -->
 <footer class="footer">
   <div class="container">
@@ -1095,6 +1158,8 @@ button,a,input,select,textarea{touch-action:manipulation}
         <a href="#schedule">Lịch tuyển sinh</a>
         <a href="#faq">Hỏi đáp</a>
         <a href="#contact">Liên hệ</a>
+        <a href="#portal">Cổng học tập</a>
+        <a href="https://thi.tuyensinhnghe.com/app/exam">Thi trực tuyến</a>
       </div>
     </div>
     <div class="footer-bottom">
